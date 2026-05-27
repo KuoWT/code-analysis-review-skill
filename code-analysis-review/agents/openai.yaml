@@ -1,0 +1,6 @@
+interface:
+  display_name: "Code Analysis Review"
+  short_description: "C# and Python code risk analysis"
+  default_prompt: "Use $code-analysis-review to analyze this C# or Python project and produce a README-style Markdown report."
+policy:
+  allow_implicit_invocation: true
